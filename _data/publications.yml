@@ -1,4 +1,10 @@
 main:
+  - title: "Reconsidering the Energy Efficiency of Spiking Neural Networks Inference from Analytical Perspectives"
+    authors:  <strong>Zhanglu Yan</strong>, Zhenyu Bai, Kaiwen Tang, Weng-Fai Wong 
+    conference_short: TCAD
+    conference: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems <strong>(TCAD)</strong>, 2026.
+    image: ./assets/img/tcad_reconsider.png
+
   - title: "ShiftLIF: Efficient Multi-Level Spiking Neurons with Power-of-Two Quantization"
     authors: Kaiwen Tang, Di Yu, Jiaqi Zheng, Changze Lv, Qianhui Liu, <strong>Zhanglu Yan*</strong>, Weng-Fai Wong (*Corresponding authors)
     conference_short: ACM MM
