@@ -11,6 +11,7 @@ I am a Research Fellow at National University of Singapore (NUS). I received the
 Investigating the inner mechanisms of spiking neural networks across material, circuit, architecture, algorithm, and application levels, with the goal of developing truly energy-efficient SNN systems.
 
 ## News
+- **[Dec. 2026]** 5 papers accepted: 2 to AAAI 2027, 1 by IEEE TPDS, 1 to BIBM 2026, and 1 by IEEE TCC!
 - **[July. 2026]** Our paper about new SNN/QNN energy analysis is accepted to IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) ! 
 - **[July. 2026]** Our paper about new SNN activation function is accepted to ACM MM 2026 (MM) !
 - **[July. 2026]** Our paper about high-order burst spiking encoding is accepted to Nature Communication (NC) !
