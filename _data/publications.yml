@@ -1,113 +1,145 @@
+# Published or accepted papers, following the faculty CV and subsequent updates.
+# Use the publication/venue year, including future years for accepted papers.
+# Entries with status: preprint are not displayed on the homepage.
+# Author markers: * = co-first author; † = corresponding/co-corresponding author.
 main:
+  - title: "Matterhorn: Efficient Analog Sparse Spiking Transformer Architecture with Masked Time-to-First-Spike Encoding"
+    year: 2027
+    authors: '<span class="publication-author">Z. Yan</span>, K. Tang, Z. Zhu, Z. Bai, Q. Liu, W.-F. Wong'
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence
+
+  - title: "SpikySpace: A Spiking State Space Model for Energy-Efficient Time Series Forecasting"
+    year: 2027
+    authors: 'K. Tang, J. Zheng, Y. Jin, Y. Qiu, G. Sun, <span class="publication-author">Z. Yan<sup>†</sup></span>, W.-F. Wong'
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence
+
+  - title: "Spinal-Inspired Artificial Tactile Interneuron with High-Order Burst Spiking for Intelligent Edge Interfaces"
+    year: 2026
+    authors: 'F. Li<sup>*</sup>, <span class="publication-author">Z. Yan<sup>*</sup></span>, J. Mao, G. Liu, H. Ren, B. Qin, Z. Zhang, H. Zhang, Y. Shen, Z. Zheng, W. Feng, D. Li, Y. Tang, S. Wang, Y. Jin, T. Luo, W.-F. Wong, H. Wang, B. Zhu'
+    conference_short: Nat. Commun.
+    conference: Nature Communications
+
   - title: "Reconsidering the Energy Efficiency of Spiking Neural Networks Inference from Analytical Perspectives"
-    authors:  <strong>Zhanglu Yan</strong>, Zhenyu Bai, Kaiwen Tang, Weng-Fai Wong 
+    year: 2026
+    authors: '<span class="publication-author">Z. Yan</span>, Z. Bai, K. Tang, W.-F. Wong'
     conference_short: TCAD
-    conference: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems <strong>(TCAD)</strong>, 2026.
-    image: ./assets/img/tcad_reconsider.png
+    conference: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+
+  - title: "SparrowSNN: A Hardware/software Co-design for Energy Efficient Low Power Application"
+    year: 2026
+    authors: 'Z. Bai, <span class="publication-author">Z. Yan<sup>†</sup></span>, B. Gao, T. Mitra, W.-F. Wong'
+    conference_short: TCAD
+    conference: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+
+  - title: "Otters: An Energy-Efficient Spiking Transformer via Optical Time-to-First-Spike Encoding"
+    year: 2026
+    authors: '<span class="publication-author">Z. Yan<sup>*†</sup></span>, J. Mao<sup>*</sup>, Q. Liu, F. Li, T. Luo, G. Pan, B. Zhu, W.-F. Wong'
+    conference_short: ICLR
+    conference: International Conference on Learning Representations
+
+  - title: "Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation"
+    year: 2026
+    authors: 'C. Wang, <span class="publication-author">Z. Yan<sup>†</sup></span>, Z. Zhou<sup>†</sup>, X. Chen, W.-F. Wong'
+    conference_short: WWW
+    conference: The ACM Web Conference
+
+  - title: "A Data-Driven Dynamic Execution Orchestration Architecture"
+    year: 2026
+    authors: 'Z. Bai<sup>*</sup>, P. Dangi<sup>*</sup>, R. Juneja, Z. Li<sup>†</sup>, <span class="publication-author">Z. Yan</span>, H. Lan, T. Mitra'
+    conference_short: ASPLOS
+    conference: ACM International Conference on Architectural Support for Programming Languages and Operating Systems
+    notes: Best Paper Honorable Mention
 
   - title: "ShiftLIF: Efficient Multi-Level Spiking Neurons with Power-of-Two Quantization"
-    authors: Kaiwen Tang, Di Yu, Jiaqi Zheng, Changze Lv, Qianhui Liu, <strong>Zhanglu Yan*</strong>, Weng-Fai Wong (*Corresponding authors)
+    year: 2026
+    authors: 'K. Tang, D. Yu, J. Zheng, C. Lv, Q. Liu, <span class="publication-author">Z. Yan<sup>†</sup></span>, W.-F. Wong'
     conference_short: ACM MM
-    conference:  ACM International Conference on Multimedia <strong>(MM)</strong>, 2026.
-    image: ./assets/img/shiftlif.png
-    
-  - title: "Spinal-inspired artificial tactile interneuron with high-order burst spiking for intelligent edge interfaces"
-    authors:  Fanfan Li#, <strong>Zhanglu Yan#</strong>, J. Mao, G. Liu, H. Ren, B. Qin, Z. Zhang, H. Zhang, Y. Shen, Z. Zheng, W. Feng, D. Li, Y. Tang, S. Wang, Y. Jin, T. Luo, W.-f. Wong, Hong Wang, Bowen Zhu (#Equal contributions)
-    conference_short: NC
-    conference: Nature Communication <strong>(NC)</strong>, 2026.
-    image: ./assets/img/NC.png
+    conference: ACM International Conference on Multimedia
 
-  - title: "SparrowSNN: A hardware/software co-design for energy efficient ECG classification"
-    authors:  Zhenyu Bai, <strong>Zhanglu Yan*</strong>, Gao Bin, Tulika Mitra, Weng-Fai Wong (*Corresponding authors)
-    conference_short: TCAD
-    conference: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems <strong>(TCAD)</strong>, 2026.
-    image: ./assets/img/tcad.png
-
-  
-  - title: "Otters: An Energy-Efficient Spiking Transformer via Optical Time-to-First-Spike Encoding"
-    authors:  <strong>Zhanglu Yan*</strong>, Jiayi Mao, Qianhui Liu, Fanfan Li, Tao Luo, Gang Pan, Bowen Zhu, Weng-Fai Wong (*Corresponding authors)
-    conference_short: ICLR
-    conference: The Fourteenth International Conference on Learning Representations <strong>(ICLR)</strong>, 2026.
-    image: ./assets/img/otters.png
-    
-  - title: "HyperSNN: A new efficient and robust deep learning model for resource constrained control applications"
-    authors:  <strong>Zhanglu Yan</strong>, Shida Wang, Kaiwen Tang, Zhenyu Bai, Weng-Fai Wong 
+  - title: "HyperSNN: A New Efficient and Robust Deep Learning Model for Resource Constrained Control Applications"
+    year: 2026
+    authors: '<span class="publication-author">Z. Yan</span>, S. Wang, K. Tang, Z. Bai, W.-F. Wong'
     conference_short: ACC
-    conference: The American Control Conference <strong>(ACC)</strong>, 2026.
-    image: ./assets/img/acc26.png
+    conference: American Control Conference
     notes: Oral presentation
 
-  - title: "Energy-Efficient and Dequantization-Free Q-LLMs: A Spiking Neural Network Approach to Salient Value Mitigation"
-    authors: Chenyu Wang, <strong>Zhanglu Yan*</strong>, Zhi Zhou*, Xu Chen, Weng-Fai Wong (*Corresponding authors)
-    conference_short: WWW
-    conference: THE ACM WEB CONFERENCE 2026 <strong>(WWW)</strong>, 2026.
-    image: ./assets/img/SpikeQuant.png
-    
-  - title: "A Data-Driven Dynamic Execution Orchestration Architecture"
-    authors: Zhenyu Bai, Pranav Dangi, Rohan Juneja, Zhaoying Li, <strong>Zhanglu Yan</strong>,  Huiying Lan, Tulika Mitra 
-    conference_short: ASPLOS
-    conference: The 2026 International Conference on Architectural Support for Programming Languages and Operating Systems <strong>(ASPLOS)</strong>, 2026.
-    image: ./assets/img/canon.png
-  - title: "Sorbet: A Neuromorphic Hardware-Compatible Transformer-Based Spiking Language Model"
-    authors: Kaiwen Tang, <strong>Zhanglu Yan*</strong>, Weng-Fai Wong (*Corresponding authors)
-    conference_short: ICML
-    conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2409.15298
-    code: https://github.com/Kaiwen-Tang/Sorbet
-    image: ./assets/img/sorbet.png
-  - title: "Low Latency Conversion of Artificial Neural Network Models to Rate-encoded Spiking Neural Networks"
-    authors: <strong>Zhanglu Yan</strong>, Kaiwen Tang, Jun Zhou, Weng-Fai Wong
+  - title: "Efficient and Robust Spiking Neural Networks for sEMG-Based Muscle Fatigue Detection"
+    year: 2026
+    authors: 'K. Tang, J. Dong, <span class="publication-author">Z. Yan<sup>†</sup></span>, W.-F. Wong'
+    conference_short: BIBM
+    conference: IEEE International Conference on Bioinformatics and Biomedicine
+
+  - title: "AutoEdge: Predictive Autoscaling for Hierarchical Federated Learning on Public Edge Platforms"
+    year: 2026
+    authors: 'C. Wang, M. Zhao, K. Zhao, Z. Zhou, <span class="publication-author">Z. Yan</span>, M. Cui, D. Guo, X. Chen'
+    conference_short: TPDS
+    conference: IEEE Transactions on Parallel and Distributed Systems
+
+  - title: "LD-LoRA: Resource-Efficient Edge-Cloud Collaborative Fine-Tuning of Language Models via Layer Importance Aware Adaptation"
+    year: 2026
+    authors: 'C. Wang, <span class="publication-author">Z. Yan</span>, Y. Liang, Z. Zhou, S. Yue, F. Xu, X. Chen, D. Guo'
+    conference_short: TCC
+    conference: IEEE Transactions on Cloud Computing
+
+  - title: "Low Latency Conversion of Artificial Neural Network Models to Rate-Encoded Spiking Neural Networks"
+    year: 2025
+    authors: '<span class="publication-author">Z. Yan</span>, K. Tang, J. Zhou, W.-F. Wong'
     conference_short: TNNLS
-    conference: IEEE Transactions on Neural Networks and Learning Systems <strong>(TNNLS)</strong>, 2025.
-    pdf: https://arxiv.org/pdf/2211.08410
-    code: https://github.com/zhangluyan9/Low-latency-SNNs    
-    image: ./assets/img/tnnls.png
-  - title: "OneSpike: Ultra-low latency spiking neural networks"
-    authors: Kaiwen Tang#, <strong>Zhanglu Yan#*</strong>, Weng-Fai Wong (*Corresponding authors,#Equal contributions)
-    conference_short: IJCNN
-    conference: International Joint Conference on Neural Networks <strong>(IJCNN)</strong>, 2024.
-    code: https://github.com/Kaiwen-Tang/OneSpike
-    image: ./assets/img/onespike.png
+    conference: IEEE Transactions on Neural Networks and Learning Systems
+
+  - title: "Sorbet: A Neuromorphic Hardware-Compatible Transformer-Based Spiking Language Model"
+    year: 2025
+    authors: 'K. Tang, <span class="publication-author">Z. Yan<sup>†</sup></span>, W.-F. Wong'
+    conference_short: ICML
+    conference: International Conference on Machine Learning
+
   - title: "Integrating Deep Learning and Synthetic Biology: A Co-Design Approach for Enhancing Gene Expression via N-Terminal Coding Sequences"
-    authors: <strong>Zhanglu Yan#*</strong>, Weiran Chu#, Yuhua Sheng, Kaiwen Tang, Shida Wang, Yanfeng Liu*, Weng-Fai Wong (*Corresponding authors,#Equal contributions)
-    conference_short: ACS Synth. Biol
-    conference: ACS Synthetic Biology <strong>(ACS Synth. Biol)</strong>, 2024.
-    pdf: https://arxiv.org/pdf/2402.13297
-    image: ./assets/img/biology.png
-  - title: "Numerical solution-based algorithm assisted development of a continuous flow microwave reactor"
-    authors: Huayu Yang, <strong>Zhanglu Yan</strong>, Huacheng Zhu, Bowen Yan, Wei Chen, Daming Fan
+    year: 2024
+    authors: '<span class="publication-author">Z. Yan<sup>*†</sup></span>, W. Chu<sup>*</sup>, Y. Sheng, K. Tang, S. Wang, Y. Liu<sup>†</sup>, W.-F. Wong'
+    conference_short: ACS Synth. Biol.
+    conference: ACS Synthetic Biology
+
+  - title: "Numerical Solution-Based Algorithm Assisted Development of a Continuous Flow Microwave Reactor"
+    year: 2024
+    authors: 'H. Yang, <span class="publication-author">Z. Yan</span>, H. Zhu, B. Yan, W. Chen, D. Fan'
     conference_short: CEJ
-    conference: Chemical Engineering Journal <strong>(CEJ)</strong>, 2024.
-    image: ./assets/img/cej.png
-  - title: "CQ + Training: Minimizing Accuracy Loss in Conversion from Convolutional Neural Networks to Spiking Neural Networks"
-    authors: <strong>Zhanglu Yan*#</strong>, Jun Zhou#, Weng-Fai Wong (*Corresponding authors,#Equal contributions)
+    conference: Chemical Engineering Journal
+
+  - title: "OneSpike: Ultra-Low Latency Spiking Neural Networks"
+    year: 2024
+    authors: 'K. Tang<sup>*</sup>, <span class="publication-author">Z. Yan<sup>*†</sup></span>, W.-F. Wong'
+    conference_short: IJCNN
+    conference: International Joint Conference on Neural Networks
+
+  - title: "CQ+ Training: Minimizing Accuracy Loss in Conversion From Convolutional Neural Networks to Spiking Neural Networks"
+    year: 2023
+    authors: '<span class="publication-author">Z. Yan<sup>*†</sup></span>, J. Zhou<sup>*</sup>, W.-F. Wong'
     conference_short: TPAMI
-    conference: IEEE Transactions on Pattern Analysis and Machine Intelligence <strong>(TPAMI)</strong>, 2023.
-    pdf: https://ieeexplore.ieee.org/abstract/document/10152465/
-    code: https://github.com/zhangluyan9/CQ-PLUS-Training
-    image: ./assets/img/cq+.png
+    conference: IEEE Transactions on Pattern Analysis and Machine Intelligence
+
   - title: "Efficient Hyperdimensional Computing"
-    authors: <strong>Zhanglu Yan</strong>,  Shida Wang, Kaiwen Tang, Weng-Fai Wong 
+    year: 2023
+    authors: '<span class="publication-author">Z. Yan</span>, S. Wang, K. Tang, W.-F. Wong'
     conference_short: ECML
-    conference: Joint European Conference on Machine Learning and Knowledge Discovery in Databases <strong>(ECML)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2301.10902
-    code: https://github.com/zhangluyan9/EffHDC
-    image: ./assets/img/hdc.png
+    conference: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
     notes: Oral presentation
-  - title: "EEG classification with spiking neural network: Smaller, better, more energy efficient"
-    authors: <strong>Zhanglu Yan</strong>, Jun Zhou, Weng-Fai Wong 
-    conference_short: SH
-    conference: Smart Health <strong>(SH)</strong>, 2022.
-    image: ./assets/img/eeg.png
-  - title: "Near lossless transfer learning for spiking neural networks"
-    authors: <strong>Zhanglu Yan*#</strong>, Jun Zhou#, Weng-Fai Wong (*Corresponding authors,#Equal contributions)
-    conference_short: AAAI
-    conference: Proceedings of the AAAI conference on artificial intelligence <strong>(AAAI)</strong>, 2021.
-    pdf: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=pBjJBj0AAAAJ&sortby=pubdate&citation_for_view=pBjJBj0AAAAJ:u-x6o8ySG0sC
-    code: https://github.com/zhangluyan9/CQ-PLUS-Training
-    image: ./assets/img/cq.png
-  - title: "Energy efficient ECG classification with spiking neural network"
-    authors: <strong>Zhanglu Yan</strong>, Jun Zhou, Weng-Fai Wong 
+
+  - title: "EEG Classification with Spiking Neural Network: Smaller, Better, More Energy Efficient"
+    year: 2022
+    authors: '<span class="publication-author">Z. Yan</span>, J. Zhou, W.-F. Wong'
+    conference_short: Smart Health
+    conference: Smart Health
+
+  - title: "Energy Efficient ECG Classification with Spiking Neural Network"
+    year: 2021
+    authors: '<span class="publication-author">Z. Yan</span>, J. Zhou, W.-F. Wong'
     conference_short: BSPC
-    conference: Biomedical Signal Processing and Control <strong>(BSPC)</strong>, 2021.
-    image: ./assets/img/ecg.png
+    conference: Biomedical Signal Processing and Control
+
+  - title: "Near Lossless Transfer Learning for Spiking Neural Networks"
+    year: 2021
+    authors: '<span class="publication-author">Z. Yan<sup>*†</sup></span>, J. Zhou<sup>*</sup>, W.-F. Wong'
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence

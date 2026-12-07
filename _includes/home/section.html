@@ -1,0 +1,22 @@
+{% case include.name %}
+{% when 'about' %}
+<section class="content-section about-section" aria-labelledby="about-me">
+{% capture section_text %}{% include about.md %}{% endcapture %}{{ section_text | markdownify }}
+</section>
+{% when 'research' %}
+<section class="content-section research-section" aria-labelledby="research-interests">
+{% capture section_text %}{% include research.md %}{% endcapture %}{{ section_text | markdownify }}
+</section>
+{% when 'news' %}
+<section class="content-section news-section" aria-labelledby="news">
+{% capture section_text %}{% include news.md %}{% endcapture %}{{ section_text | markdownify }}
+</section>
+{% when 'papers' %}
+<section class="content-section papers-section" aria-labelledby="publications">
+{% include publications.md %}
+</section>
+{% when 'services' %}
+<section class="content-section services-section" aria-labelledby="services">
+{% capture section_text %}{% include services.md %}{% endcapture %}{{ section_text | markdownify }}
+</section>
+{% endcase %}

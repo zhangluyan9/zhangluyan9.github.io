@@ -1,0 +1,17 @@
+<div class="identity">
+  <div class="portrait-wrap"><img class="portrait" src="{{ '/assets/img/mine.png' | relative_url }}" alt="Yan Zhanglu" width="908" height="858" fetchpriority="high"></div>
+  <div class="identity-copy">
+    <h1><span class="name-en">Yan Zhanglu</span></h1>
+    <div class="appointment">
+      <p class="position">{{ site.position }}</p><span class="appointment-separator" aria-hidden="true">·</span><p class="affiliation">{{ site.affiliation }}</p>
+    </div>
+  </div>
+  <div class="identity-contact">
+    <a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <div class="social-links" aria-label="Professional profiles">
+      <a href="{{ site.google_scholar }}">Google Scholar</a>
+      <a href="{{ site.github_link }}">GitHub</a>
+      <a href="{{ site.linkedin }}">LinkedIn</a>
+    </div>
+  </div>
+</div>

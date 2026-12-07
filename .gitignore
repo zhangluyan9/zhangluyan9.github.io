@@ -5,3 +5,11 @@ Gemfile.lock
 .DS_Store
 .jekyll-cache
 git-update.sh
+
+# Local design studies retained for comparison, not part of the published site.
+/designs/
+/assets/designs/
+/_data/designs.json
+/_data/header_options.json
+/_includes/designs/
+/_layouts/design.html

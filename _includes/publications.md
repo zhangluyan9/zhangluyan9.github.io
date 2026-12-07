@@ -1,51 +1,24 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
+<h2 id="publications">Publications</h2>
 
 <div class="publications">
-<ol class="bibliography">
+  <p class="publication-legend"><sup>*</sup> Co-first author · <sup>†</sup> Corresponding or co-corresponding author</p>
 
-{% for link in site.data.publications.main %}
-
-<li>
-<div class="pub-row">
-  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    {% if link.image %} 
-    <img src="{{ link.image }}" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
-    {% if link.conference_short %} 
-    <abbr class="badge">{{ link.conference_short }}</abbr>
-    {% endif %}
-    {% endif %}
+  {% assign published_papers = site.data.publications.main | where_exp: "paper", "paper.status != 'preprint'" %}
+  {% assign publication_years = published_papers | group_by: "year" | sort: "name" | reverse %}
+  {% for year in publication_years %}
+  <div class="publication-year-group">
+  <h3 class="publication-year" id="publications-{{ year.name }}">{{ year.name }}</h3>
+  <ol class="publication-list" aria-labelledby="publications-{{ year.name }}">
+    {% for paper in year.items %}
+    <li>
+      <strong class="publication-label">[{{ paper.conference_short | escape }}’{{ year.name | slice: -2, 2 }}]</strong>
+      {{ paper.authors }}.
+      {{ paper.title | escape }}.
+      <em>{{ paper.conference | escape }}</em>, {{ paper.year }}.
+      {% if paper.notes %}<span class="publication-note">{{ paper.notes | escape }}.</span>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
   </div>
-  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-      <div class="title"><a href="{{ link.pdf }}">{{ link.title }}</a></div>
-      <div class="author">{{ link.authors }}</div>
-      <div class="periodical"><em>{{ link.conference }}</em>
-      </div>
-    <div class="links">
-      {% if link.pdf %} 
-      <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      {% endif %}
-      {% if link.code %} 
-      <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-      {% endif %}
-      {% if link.page %} 
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
-      {% endif %}
-      {% if link.bibtex %} 
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
-      {% endif %}
-      {% if link.notes %} 
-      <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
-      {% endif %}
-      {% if link.others %} 
-      {{ link.others }}
-      {% endif %}
-    </div>
-  </div>
-</div>
-</li>
-<br>
-
-{% endfor %}
-
-</ol>
+  {% endfor %}
 </div>
